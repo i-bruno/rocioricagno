@@ -14,7 +14,7 @@ import Devastacion from './components/Devastacion/Devastacion';
 import Devenirterritorio from './components/Devenirterritorio/Devenirterritorio';
 import Seniorita from './components/Seniorita/Seniorita';
 import Error from './components/Error/Error';
-
+import Exposiciones from './components/Exposiciones/Exposiciones';
 import Bio from './components/Bio/Bio';
 import Contacto from './components/Contacto/Contacto';
 import 'react-photo-view/dist/react-photo-view.css';
@@ -43,6 +43,7 @@ function App() {
           <Route path="/devenirterritorio" element={<Devenirterritorio />} />
           <Route path="/seniorita" element={<Seniorita />} />
           <Route path="/contacto" element={<Contacto />} />
+          <Route path="/exposiciones" element={<Exposiciones />} />
           <Route path="*" element={<Error />} />
         </Routes>
       </BrowserRouter>
