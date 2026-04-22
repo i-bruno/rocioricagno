@@ -13,10 +13,12 @@ import Inestable from './components/Inestable/Inestable';
 import Devastacion from './components/Devastacion/Devastacion';
 import Devenirterritorio from './components/Devenirterritorio/Devenirterritorio';
 import Seniorita from './components/Seniorita/Seniorita';
+import Monte from './components/Monte/Monte';
 import Error from './components/Error/Error';
 import Exposiciones from './components/Exposiciones/Exposiciones';
 import Bio from './components/Bio/Bio';
 import Contacto from './components/Contacto/Contacto';
+import Construir from './components/Construir/Construir';
 import 'react-photo-view/dist/react-photo-view.css';
 
 
@@ -44,6 +46,8 @@ function App() {
           <Route path="/seniorita" element={<Seniorita />} />
           <Route path="/contacto" element={<Contacto />} />
           <Route path="/exposiciones" element={<Exposiciones />} />
+          <Route path="/monte" element={<Monte />} />
+          <Route path="/construir" element={<Construir />} />
           <Route path="*" element={<Error />} />
         </Routes>
       </BrowserRouter>

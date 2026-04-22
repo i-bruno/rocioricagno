@@ -64,6 +64,10 @@ const Obras = (props) => {
     "./img/obras/10_seniorita/senioritaDetalle2.webp"
   ]
 
+  let monte = [
+    
+  ]
+
   switch (props.obra) {
 
     case 'proyectoarana':

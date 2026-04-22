@@ -1,0 +1,35 @@
+import React from 'react'
+import "./Construir.css"
+import Obras from '../Obras/Obras'
+import { useTranslation } from "react-i18next";
+
+const Construir = () => {
+    const { t } = useTranslation();
+    return (
+        <div className="gridObra">
+            <section className="galeria">
+                < Obras obra='construir' />
+            </section>
+            <section class="texto">
+                <h6 className='titulo'>
+                    {t("arte.construir.titulo")}
+                </h6>
+                <div className='textoObra'>
+                    <p>
+                        {t("arte.construir.p1")}
+                    </p>
+                </div>
+                <p className='textoDetalle'>
+                    2021
+                </p>
+                <section className='Botonera d-flex flex-column min-content'>
+                    <div className='botones'>
+                        <a href="https://vimeo.com/653312156" target='_blank' rel="noopener noreferrer"><button className="botonArana">Ver video</button></a>
+                    </div>
+                </section>
+            </section>
+        </div>
+    )
+}
+
+export default Construir

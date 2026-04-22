@@ -114,6 +114,14 @@
             "sub":"Contrato de maestras de 1923 bordado a mano sobre guardapolvo blanco con escarapela",
             "p1":"La obra denuncia el uso y apropiación del cuerpo de la mujer maestra en un tiempo histórico determinado pero que aún hoy pesa en las espaldas de las trabajadoras de la educación. La naturalización del término señorita y las consecuencias de ese estereotipo. El texto del bordado es una aproximación a partir de información que ronda en el imaginario cultural de la sociedad y el ámbito educativo.",
             "p2":"Durante el proceso de construcción nacional se comenzó a poner a las mujeres delante del pizarrón. Se indicó que eran más idóneas para ocupar ese rol ya que la maternidad y el cuidado de los niños era en ellas algo innato, por amor, por vocación, de aquí el sueldo bajo y la poca valoración de su trabajo. Se esperaba que extendieran los cuidados y la enseñanza de valores de manera formal. Todavía resuena el dicho 'como una segunda madre'."
+        },
+        "monte":{
+            "titulo": "¿Que guarda el monte?",
+            "p1": "¿Qué guarda el monte? Es una pieza textil construida a partir de la sublimación de una cartografía naval ubicada en uno de los pasillos de una casa familiar en el Delta del Paraná. Telas plegadas y cortadas unidas mediante puntadas manuales atraviesan poéticamente el territorio. Texturas y colores evocan la suavidad del agua y la rugosidad de la tierra. A través de este libro, se invita al lector a sumergirse en un viaje imaginario y sensorial por los paisajes cambiantes del delta, donde las islas se transforman con el ritmo de las mareas y la vida se desarrolla en una íntima conexión con el entorno." 
+        },
+        "construir":{
+            "titulo": "Construir y sostener",
+            "p1": "Acción performática realizada a orillas del arroyo El Pescado en las afueras de la ciudad de La Plata en el marco de las prácticas artísticas en Residencia Interzona."
         }
     },
     "lang_es": "Español",
