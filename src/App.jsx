@@ -1,7 +1,13 @@
 import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Inicio from './components/Inicio/Inicio';
 import Navbar from './components/Navbar/Navbar';
+//Menú
+import Inicio from './components/Inicio/Inicio';
+import Textos from './components/Textos/Textos';
+import Exposiciones from './components/Exposiciones/Exposiciones';
+import Bio from './components/Bio/Bio';
+import Contacto from './components/Contacto/Contacto';
+
 //Obras
 import Proyectoarana from './components/Proyectoarana/Proyectoarana';
 import Silencio from './components/Silencio/Silencio';
@@ -14,11 +20,10 @@ import Devastacion from './components/Devastacion/Devastacion';
 import Devenirterritorio from './components/Devenirterritorio/Devenirterritorio';
 import Seniorita from './components/Seniorita/Seniorita';
 import Monte from './components/Monte/Monte';
-import Error from './components/Error/Error';
-import Exposiciones from './components/Exposiciones/Exposiciones';
-import Bio from './components/Bio/Bio';
-import Contacto from './components/Contacto/Contacto';
 import Construir from './components/Construir/Construir';
+//Página de error
+import Error from './components/Error/Error';
+
 import 'react-photo-view/dist/react-photo-view.css';
 
 
@@ -49,6 +54,7 @@ function App() {
           <Route path="/monte" element={<Monte />} />
           <Route path="/construir" element={<Construir />} />
           <Route path="*" element={<Error />} />
+          <Route path="/textos" element={<Textos />} />
         </Routes>
       </BrowserRouter>
     </>
