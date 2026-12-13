@@ -120,6 +120,9 @@ export const Navbar = () => {
                                     </ul>
                                 </li>
                                 <li className="nav-item" onClick={closeMenu}>
+                                    <NavLink to={`/textos`} className="nav-link" aria-current="page">{t("nav.textos")}</NavLink>
+                                </li>
+                                <li className="nav-item" onClick={closeMenu}>
                                     <NavLink to={`/exposiciones`} className="nav-link" aria-current="page">{t("nav.exposiciones")}</NavLink>
                                 </li>
                                 <li className="nav-item" onClick={closeMenu}>
