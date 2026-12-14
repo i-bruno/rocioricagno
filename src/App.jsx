@@ -24,6 +24,9 @@ import Construir from './components/Construir/Construir';
 //Página de error
 import Error from './components/Error/Error';
 
+//Catálogo
+import Catalogo from './components/Catalogo/Catalogo';
+
 import 'react-photo-view/dist/react-photo-view.css';
 
 
@@ -55,6 +58,7 @@ function App() {
           <Route path="/construir" element={<Construir />} />
           <Route path="*" element={<Error />} />
           <Route path="/textos" element={<Textos />} />
+          <Route path="/catalogo" element={<Catalogo />} />
         </Routes>
       </BrowserRouter>
     </>

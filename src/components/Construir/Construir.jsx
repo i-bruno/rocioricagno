@@ -28,6 +28,7 @@ const Construir = () => {
                     </div>
                 </section>
             </section>
+            <iframe src="https://player.vimeo.com/video/653312156?autopause=0&amp;player_id=0&amp;app_id=58479" width="960" height="540" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Construir y sostener"></iframe>
         </div>
     )
 }
