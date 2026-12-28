@@ -65,7 +65,18 @@ const Obras = (props) => {
   ]
 
   let monte = [
-    
+    "./img/obras/12_monte/monte.webp"
+  ]
+
+  let construir = [
+    "./img/obras/11_construir/construir01.webp",
+    "./img/obras/11_construir/construir02.webp",
+    "./img/obras/11_construir/construir03.webp",
+    "./img/obras/11_construir/construir04.webp",
+    "./img/obras/11_construir/construir05.webp",
+    "./img/obras/11_construir/construir06.webp",
+    "./img/obras/11_construir/construir07.webp",
+    "./img/obras/11_construir/construir08.webp"
   ]
 
   switch (props.obra) {
@@ -121,56 +132,56 @@ const Obras = (props) => {
         </>
       )
 
-      case 'pielderio':
-        return (
-          <>
-            <PhotoProvider>
-              <div className="contenedorPiel">
-                {pielderio.map((image, index) => {
-                  return (
-                    <PhotoView key={index} src={image}>
-                      <img src={image} alt="obras de arte" className='imgObras' />
-                    </PhotoView>
-                  )
-                })}
-              </div>
-            </PhotoProvider>
-          </>
-        )
+    case 'pielderio':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedorPiel">
+              {pielderio.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
 
-        case 'sintesis':
-          return (
-            <>
-              <PhotoProvider>
-                <div className="contenedor">
-                  {sintesis.map((image, index) => {
-                    return (
-                      <PhotoView key={index} src={image}>
-                        <img src={image} alt="obras de arte" className='imgObras' />
-                      </PhotoView>
-                    )
-                  })}
-                </div>
-              </PhotoProvider>
-            </>
-          )
+    case 'sintesis':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {sintesis.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
 
-          case 'memoria':
-            return (
-              <>
-                <PhotoProvider>
-                  <div className="contenedor">
-                    {memoria.map((image, index) => {
-                      return (
-                        <PhotoView key={index} src={image}>
-                          <img src={image} alt="obras de arte" className='imgObras' />
-                        </PhotoView>
-                      )
-                    })}
-                  </div>
-                </PhotoProvider>
-              </>
-            )
+    case 'memoria':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {memoria.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
 
     case 'inestable':
       return (
@@ -229,6 +240,40 @@ const Obras = (props) => {
           <PhotoProvider>
             <div className="contenedor">
               {seniorita.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
+
+    case 'construir':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {construir.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
+
+    case 'monte':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {monte.map((image, index) => {
                 return (
                   <PhotoView key={index} src={image}>
                     <img src={image} alt="obras de arte" className='imgObras' />

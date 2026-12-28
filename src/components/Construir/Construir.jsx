@@ -10,7 +10,7 @@ const Construir = () => {
             <section className="galeria">
                 < Obras obra='construir' />
             </section>
-            <section class="texto">
+            <section className="texto">
                 <h6 className='titulo'>
                     {t("arte.construir.titulo")}
                 </h6>
@@ -22,13 +22,15 @@ const Construir = () => {
                 <p className='textoDetalle'>
                     2021
                 </p>
-                <section className='Botonera d-flex flex-column min-content'>
+                {/* <section className='Botonera d-flex flex-column min-content'>
                     <div className='botones'>
                         <a href="https://vimeo.com/653312156" target='_blank' rel="noopener noreferrer"><button className="botonArana">Ver video</button></a>
                     </div>
-                </section>
+                </section> */}
             </section>
-            <iframe src="https://player.vimeo.com/video/653312156?autopause=0&amp;player_id=0&amp;app_id=58479" width="960" height="540" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Construir y sostener"></iframe>
+            <section className="video">
+                <iframe src="https://player.vimeo.com/video/653312156?autopause=0&amp;player_id=0&amp;app_id=58479" width="960" height="540" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Construir y sostener"></iframe>
+            </section>
         </div>
     )
 }

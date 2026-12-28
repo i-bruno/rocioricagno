@@ -27,7 +27,7 @@ export const Navbar = () => {
                 <nav className="navbar navbar-expand-lg bg-white fixed-top border-bottom border-dark">
                     <div className="container-fluid">
 
-                        <a class="navbar-brand" href="/">Rocío Ricagno</a>
+                        <a className="navbar-brand" href="/">Rocío Ricagno</a>
 
                         <button className={`navbar-toggler ${isMenuOpen ? '' : 'collapsed'}`}
                             type="button"
@@ -129,7 +129,7 @@ export const Navbar = () => {
                                     <NavLink to={`/contacto`} className="nav-link">{t("nav.contacto")}</NavLink>
                                 </li>
                             </ul>
-                            <div class="d-flex flex-column">
+                            <div className="d-flex flex-column">
                                 <div className="contenedorLink">
                                     <button onClick={() => changeLanguage("es")} className="btnTraduccion">
                                         {t("lang_es")}
