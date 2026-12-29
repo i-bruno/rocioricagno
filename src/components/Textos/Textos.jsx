@@ -7,7 +7,7 @@ const Textos = () => {
     return (
         <>
             <section className="contenedorTexto">
-                <h6><b>Textos que acompañaron la exposición realizada en el Archivo General de la Nación</b></h6>
+                <h6><b>Textos que acompañaron la exposición <i>Insular</i> realizada en el Archivo General de la Nación</b></h6>
                 <sub>Noviembre 2025</sub>
                 <p>El Archivo General de la Nación es uno de los principales custodios de la memoria documental del Estado Nacional. Su finalidad es reunir, ordenar, conservar y difundir la documentación que constituye las fuentes de la historia, memoria institucional y garantía de derechos individuales y colectivos.</p>
                 <p>El acervo que conserva es inmenso y abarca múltiples soportes y períodos históricos: entre los cuales se encuentran documentos vinculados al bajo delta del Paraná, tema central en la obra de la artista Rocío Ricagno.</p>
