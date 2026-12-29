@@ -21,6 +21,8 @@ import Devenirterritorio from './components/Devenirterritorio/Devenirterritorio'
 import Seniorita from './components/Seniorita/Seniorita';
 import Monte from './components/Monte/Monte';
 import Construir from './components/Construir/Construir';
+import Fondo from './components/Fondo/Fondo';
+import Casa from './components/Casa/Casa';
 //Página de error
 import Error from './components/Error/Error';
 
@@ -56,6 +58,8 @@ function App() {
           <Route path="/exposiciones" element={<Exposiciones />} />
           <Route path="/monte" element={<Monte />} />
           <Route path="/construir" element={<Construir />} />
+          <Route path="/fondo" element={<Fondo />} />
+          <Route path="/casa" element={<Casa />} />
           <Route path="*" element={<Error />} />
           <Route path="/textos" element={<Textos />} />
           <Route path="/catalogo" element={<Catalogo />} />

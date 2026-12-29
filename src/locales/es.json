@@ -8,121 +8,132 @@
         "textos": "Textos"
     },
     "bio": {
-        "p1":"Rocío Ricagno nace en el año 1990 en San Fernando, Buenos Aires. Crece en Tigre y se reconoce tanto parte de su ciudad como de sus islas. Es artista visual y docente. Sus prácticas artísticas se vinculan con el delta del río Paraná, donde utiliza diversos lenguajes y acciones para generar nuevas miradas en torno al territorio. Recibe en 2015 el título de Profesora de Artes Visuales otorgado por la Escuela Antonio Berni. Estudia Fotografía Documental en FILO - UBA y Cine Documental Comunitario en la ENERC - 2020.",
-        "p2":"Realiza Clínica de obra con Andrés Labaké, María Lightowler y Federico de La Puente. Entre el 2020 y el 2023 asiste a los talleres de Emilia Demichelis y Diego Perrotta. durante el mismo periodo, le otorgan becas de residencia en Tucumán, Entre Ríos y Buenos Aires.",
-        "p3":"Es seleccionada para cursar el programa anual de estudios de creación y circulación de obra en Proyecto Imaginario LATAM y le fue otorgada la Beca Creación del Fondo Nacional de las Artes en el año 2021 y 2022. Recibe 1ra Mención en el 4to salón de la mujer: Género y Derechos del Centro Argentino de Arte Textil y Mención en el 5to Premio MacSur 2021. Participó en variados salones y muestras colectivas. En el 2023 el Palacio Belgrano Otamendi de la Ciudad de San Fernando adquirió una de sus obras para que forme parte de su muestra permanente en el museo y durante el 2024 realizó muestras individuales en Neuquén, Córdoba, Santa Fe y Buenos Aires.",
-        "p4":"En 2025 le otorgan una beca en Residencia Comunitaria. Estudia la licenciatura en Artes en la UNSAM, y continúa  ampliando las fronteras de expresión, incorporando publicaciones gráficas, medios audiovisuales y lo instalativo."
+        "p1": "Rocío Ricagno nace en el año 1990 en San Fernando, Buenos Aires. Crece en Tigre y se reconoce tanto parte de su ciudad como de sus islas. Es artista visual y docente. Sus prácticas artísticas se vinculan con el delta del río Paraná, donde utiliza diversos lenguajes y acciones para generar nuevas miradas en torno al territorio. Recibe en 2015 el título de Profesora de Artes Visuales otorgado por la Escuela Antonio Berni. Estudia Fotografía Documental en FILO - UBA y Cine Documental Comunitario en la ENERC - 2020.",
+        "p2": "Realiza Clínica de obra con Andrés Labaké, María Lightowler y Federico de La Puente. Entre el 2020 y el 2023 asiste a los talleres de Emilia Demichelis y Diego Perrotta. durante el mismo periodo, le otorgan becas de residencia en Tucumán, Entre Ríos y Buenos Aires.",
+        "p3": "Es seleccionada para cursar el programa anual de estudios de creación y circulación de obra en Proyecto Imaginario LATAM y le fue otorgada la Beca Creación del Fondo Nacional de las Artes en el año 2021 y 2022. Recibe 1ra Mención en el 4to salón de la mujer: Género y Derechos del Centro Argentino de Arte Textil y Mención en el 5to Premio MacSur 2021. Participó en variados salones y muestras colectivas. En el 2023 el Palacio Belgrano Otamendi de la Ciudad de San Fernando adquirió una de sus obras para que forme parte de su muestra permanente en el museo y durante el 2024 realizó muestras individuales en Neuquén, Córdoba, Santa Fe y Buenos Aires.",
+        "p4": "En 2025 le otorgan una beca en Residencia Comunitaria. Estudia la licenciatura en Artes en la UNSAM, y continúa  ampliando las fronteras de expresión, incorporando publicaciones gráficas, medios audiovisuales y lo instalativo."
     },
     "dist": {
-        "titulo":"Distinciones y becas",
-        "dist1":"2021 Beca Residencia Interzona",
-        "dist2":"2021 Beca Creación - Fondo Nacional de las Artes",
-        "dist3":"2022 Beca Creación para finalización de proyecto - Fondo Nacional de las Artes",
-        "dist4":"2022 Beca Clínica de obra - La Tribu y el Territorio",
-        "dist5":"2022 Beca Residencia La Rural Raco, Tucumán",
-        "dist6":"2022 Beca de Residencia Sirve Verse - ARTLAB",
-        "dist7":"2022 Primera Mención 4to Salón de la Mujer: Género y Derechos - Centro Argentino de Arte Textil",
-        "dist8":"2022 Mención 5to Premio MACSur - Museo de Arte Contemporáneo del Sur",
-        "dist9":"2022 Premio al reconocimiento por el aporte a la cultura sanfernandina",
+        "titulo": "Distinciones y becas",
+        "dist1": "2021 Beca Residencia Interzona",
+        "dist2": "2021 Beca Creación - Fondo Nacional de las Artes",
+        "dist3": "2022 Beca Creación para finalización de proyecto - Fondo Nacional de las Artes",
+        "dist4": "2022 Beca Clínica de obra - La Tribu y el Territorio",
+        "dist5": "2022 Beca Residencia La Rural Raco, Tucumán",
+        "dist6": "2022 Beca de Residencia Sirve Verse - ARTLAB",
+        "dist7": "2022 Primera Mención 4to Salón de la Mujer: Género y Derechos - Centro Argentino de Arte Textil",
+        "dist8": "2022 Mención 5to Premio MACSur - Museo de Arte Contemporáneo del Sur",
+        "dist9": "2022 Premio al reconocimiento por el aporte a la cultura sanfernandina",
         "dist10": "2025 Beca Residencia Comunitaria, Bermúdez, Lincoln, Provincia de Buenos Aires"
     },
-    "colectivas":{
-        "titulo":"Muestras colectivas",
-        "colec1":"2009 Centro cultural la tertulia - Don Torcuato, Tigre",
-        "colec2":"2016 Museo de la ciudad de San Fernando, Buenos Aires",
-        "colec3":"2020 Distrito Once - Circuito de arte, Buenos Aires",
-        "colec4":"2020/2021 VI y VII Encuentro de Arte Textil - Umbral Espacio de Arte, Buenos Aires",
-        "colec5":"2021 Salón Primavera - San Fernando",
-        "colec6":"2022 Quinta el Ombú - San Fernando, Buenos Aires",
-        "colec7":"2022 4to Salón de la Mujer: Género y Derechos - Centro Argentino de Arte Textil",
-        "colec8":"2022 5to Premio MACSur - Museo de Arte Contemporáneo del Sur",
-        "colec9":"2023 Amuleto Galería Muestra “Seres”, Vicente Lopez",
-        "colec10":"2023 Museo Otamendi, San Fernando - Adquisición de obra en muestra permanente",
-        "colec11":"2023 Noche de los Museos, Colegio N°6 Manuel Belgrano",
-        "colec12":"2024 Acopio de raíces. Proyecto naturaleza, textiles y paisaje. Museo de la mujer, Buenos Aires",
-        "colec13":"2024-2026 Blanda. Muestra de libros textiles.",
-        "colec14":"2025 Espacio Kuyen - SACH, Se agrandó Chacarita, Buenos Aires",
-        "colec15":"2025 Pequeñas Colecciones - Casona de los Olivera, Buenos Aires",
-        "colec16":"2025 Terra Incognita - Casona de los Olivera, Buenos Aires"
+    "colectivas": {
+        "titulo": "Muestras colectivas",
+        "colec1": "2009 Centro cultural la tertulia - Don Torcuato, Tigre",
+        "colec2": "2016 Museo de la ciudad de San Fernando, Buenos Aires",
+        "colec3": "2020 Distrito Once - Circuito de arte, Buenos Aires",
+        "colec4": "2020/2021 VI y VII Encuentro de Arte Textil - Umbral Espacio de Arte, Buenos Aires",
+        "colec5": "2021 Salón Primavera - San Fernando",
+        "colec6": "2022 Quinta el Ombú - San Fernando, Buenos Aires",
+        "colec7": "2022 4to Salón de la Mujer: Género y Derechos - Centro Argentino de Arte Textil",
+        "colec8": "2022 5to Premio MACSur - Museo de Arte Contemporáneo del Sur",
+        "colec9": "2023 Amuleto Galería Muestra “Seres”, Vicente Lopez",
+        "colec10": "2023 Museo Otamendi, San Fernando - Adquisición de obra en muestra permanente",
+        "colec11": "2023 Noche de los Museos, Colegio N°6 Manuel Belgrano",
+        "colec12": "2024 Acopio de raíces. Proyecto naturaleza, textiles y paisaje. Museo de la mujer, Buenos Aires",
+        "colec13": "2024-2026 Blanda. Muestra de libros textiles.",
+        "colec14": "2025 Espacio Kuyen - SACH, Se agrandó Chacarita, Buenos Aires",
+        "colec15": "2025 Pequeñas Colecciones - Casona de los Olivera, Buenos Aires",
+        "colec16": "2025 Terra Incognita - Casona de los Olivera, Buenos Aires"
     },
-    "individuales":{
+    "individuales": {
         "titulo": "Muestras individuales",
-        "indi1":"2023 Museo Casa Sarmiento, Tigre, Buenos Aires.",
-        "indi2":"2024 Museo de Arte Contemporáneo Conrad Meier, Villa La Angostura",
-        "indi3":"2024 Piel de Río en el Foro Abierto 2024, Universidad Nacional del Litoral, Santa Fe.",
-        "indi4":"2024 Mas allá del paisaje. Alianza Francesa, Buenos Aires",
-        "indi5":"2024 Fronteras permeables. Museo de Bellas Artes, Municipalidad de Río Cuarto, Córdoba",
-        "indi6":"2025 Insular. Noche de los Museos, Archivo General de la Nación"
+        "indi1": "2023 Museo Casa Sarmiento, Tigre, Buenos Aires.",
+        "indi2": "2024 Museo de Arte Contemporáneo Conrad Meier, Villa La Angostura",
+        "indi3": "2024 Piel de Río en el Foro Abierto 2024, Universidad Nacional del Litoral, Santa Fe.",
+        "indi4": "2024 Mas allá del paisaje. Alianza Francesa, Buenos Aires",
+        "indi5": "2024 Fronteras permeables. Museo de Bellas Artes, Municipalidad de Río Cuarto, Córdoba",
+        "indi6": "2025 Insular. Noche de los Museos, Archivo General de la Nación"
     },
-    "arte":{
-        "arana":{
+    "arte": {
+        "arana": {
             "titulo": "Proyecto Arana",
-            "sub1":"Archivo abierto",
+            "sub1": "Archivo abierto",
             "sub2": "Canal: Conducto artificial por donde se conduce el agua para distribuirla, para el riego u otros usos.",
-            "p1":"El proyecto retoma el concepto principal de canal para crear un conducto poético visual que conecte el tiempo, el territorio y su comunidad.",
-            "p2":"El canal Gobernador Arana es una obra de ingeniería civil construida para conectar los ríos Paraná Miní y Barca Grande, ubicados en la Tercera Sección de islas del delta de San Fernando, en la Provincia de Buenos Aires. Cuenta con una longitud de 8 kilómetros de largo, unos siete metros de ancho y dos metros de profundidad en el centro. Se comunica con la ciudad más cercana mediante un único transporte público que cuenta con un solo horario de recorrido diario con unas tres horas de viaje.",
-            "p3":"El Delta del Paraná está formado por un mosaico de humedales, únicos dentro del territorio argentino. Conviven allí gran variedad de especies animales y vegetación. Además tiene una posición geográfica de importancia para el transporte fluvial y el comercio de productos.",
-            "p4":"Mediante recorridos y testimonios de los habitantes se realizó un mapeo de la zona obteniendo la información de que se mantienen en pie unas 50 construcciones pero que a su vez sólo son habitadas no más de 15, mientras que la mayoría se encuentra en estado de abandono o utilizadas para periodos vacacionales.",
-            "p5":"¿Qué provocó que la mayoría de las familias hayan decidido abandonar sus casas y con ellas esa porción de tierras que las rodea?",
-            "p6":"Las acciones económicas de los gobiernos a través del tiempo fueron alterando y modificando el territorio y en consecuencia su vínculo con la comunidad.",
-            "p7":"Dentro de aquellos testimonios aparecen temas recurrentes como por ejemplo, la soberanía alimentaria en contraposición a la pesca indiscriminada, las fumigaciones de los campos, las inundaciones y en consecuencia la contaminación de los ríos. También sequías y falta de dragado que dificulta el trayecto de la única embarcación que los conecta con la ciudad. Pero por sobre todas las cosas su preocupación se centra en la falta de trabajo y la desvalorización de los productos agropecuarios de la zona.",
-            "p8":"Es en este contexto donde la naturaleza y las acciones humanas conviven en tensión. Las viviendas de los habitantes y sus costumbres están atravesadas por el paso del tiempo, el abandono y el crecimiento irreverente de la vegetación.",
-            "p9":"Arana recopila la historia oral y el patrimonio inmaterial de los habitantes pasados y actuales del Canal, resaltando la mirada de los protagonistas. Para esto utiliza como método la “cámara de contacto” que consiste en la entrega de un dispositivo fotográfico de calidad analógica, temporalmente a cada grupo familiar, para que más allá de las entrevistas y charlas, sean ellos/as mismos/as quienes compartan su modo de ver, seleccionando qué mostrar y qué contar.",
-            "p10":"Es llevado a cabo gracias al reconocimiento y apoyo económico del Fondo Nacional de Las Artes, siendo beneficiario de la Beca Creación 2021 y 2022 bajo la categoría Patrimonio.",
-            "p11":"www.proyectoarana.com.ar presenta y difunde el material recolectado para socializar las diversas maneras de habitar el Canal Arana y las islas en general. Busca ofrecer una perspectiva alternativa a las visiones predominantes que suelen reducir al delta a destinos turísticos, negocios inmobiliarios o explotaciones agroganaderas, resaltando las experiencias y modos de vida de sus habitantes."
+            "p1": "El proyecto retoma el concepto principal de canal para crear un conducto poético visual que conecte el tiempo, el territorio y su comunidad.",
+            "p2": "El canal Gobernador Arana es una obra de ingeniería civil construida para conectar los ríos Paraná Miní y Barca Grande, ubicados en la Tercera Sección de islas del delta de San Fernando, en la Provincia de Buenos Aires. Cuenta con una longitud de 8 kilómetros de largo, unos siete metros de ancho y dos metros de profundidad en el centro. Se comunica con la ciudad más cercana mediante un único transporte público que cuenta con un solo horario de recorrido diario con unas tres horas de viaje.",
+            "p3": "El Delta del Paraná está formado por un mosaico de humedales, únicos dentro del territorio argentino. Conviven allí gran variedad de especies animales y vegetación. Además tiene una posición geográfica de importancia para el transporte fluvial y el comercio de productos.",
+            "p4": "Mediante recorridos y testimonios de los habitantes se realizó un mapeo de la zona obteniendo la información de que se mantienen en pie unas 50 construcciones pero que a su vez sólo son habitadas no más de 15, mientras que la mayoría se encuentra en estado de abandono o utilizadas para periodos vacacionales.",
+            "p5": "¿Qué provocó que la mayoría de las familias hayan decidido abandonar sus casas y con ellas esa porción de tierras que las rodea?",
+            "p6": "Las acciones económicas de los gobiernos a través del tiempo fueron alterando y modificando el territorio y en consecuencia su vínculo con la comunidad.",
+            "p7": "Dentro de aquellos testimonios aparecen temas recurrentes como por ejemplo, la soberanía alimentaria en contraposición a la pesca indiscriminada, las fumigaciones de los campos, las inundaciones y en consecuencia la contaminación de los ríos. También sequías y falta de dragado que dificulta el trayecto de la única embarcación que los conecta con la ciudad. Pero por sobre todas las cosas su preocupación se centra en la falta de trabajo y la desvalorización de los productos agropecuarios de la zona.",
+            "p8": "Es en este contexto donde la naturaleza y las acciones humanas conviven en tensión. Las viviendas de los habitantes y sus costumbres están atravesadas por el paso del tiempo, el abandono y el crecimiento irreverente de la vegetación.",
+            "p9": "Arana recopila la historia oral y el patrimonio inmaterial de los habitantes pasados y actuales del Canal, resaltando la mirada de los protagonistas. Para esto utiliza como método la “cámara de contacto” que consiste en la entrega de un dispositivo fotográfico de calidad analógica, temporalmente a cada grupo familiar, para que más allá de las entrevistas y charlas, sean ellos/as mismos/as quienes compartan su modo de ver, seleccionando qué mostrar y qué contar.",
+            "p10": "Es llevado a cabo gracias al reconocimiento y apoyo económico del Fondo Nacional de Las Artes, siendo beneficiario de la Beca Creación 2021 y 2022 bajo la categoría Patrimonio.",
+            "p11": "www.proyectoarana.com.ar presenta y difunde el material recolectado para socializar las diversas maneras de habitar el Canal Arana y las islas en general. Busca ofrecer una perspectiva alternativa a las visiones predominantes que suelen reducir al delta a destinos turísticos, negocios inmobiliarios o explotaciones agroganaderas, resaltando las experiencias y modos de vida de sus habitantes."
         },
-        "abrigo":{
-            "titulo":"Capas de abrigo",
-            "sub":"Fragmentos de pinturas descascaradas sobre papel extraídas de una vivienda del Delta del Paraná",
-            "p1":"Capas de Abrigo intenta estimular en los espectadores la memoria individual y a la vez colectiva. Busca generar un espacio íntimo y reflexivo en torno a lo cotidiano. Re instalando estas piezas en espacios ajenos a su existencia, los  fragmentos de pintura de una casa abandonada funcionan como símbolo del todo. Pensando en la vivienda como resguardo y cobijo, la artista busca en ellas sus pieles y capas de abrigo. Cada superposición de color y textura registra el tiempo vivido. Esta serie esconde el abandono como característica no solo visual sino real. Intenta reconstruir las historias que habitaron esas construcciones, trayendo a la luz nuevamente los relatos que constituyeron a las familias que habitaron esos espacios,  proponiendo a partir del lenguaje de la pintura, re ensamblar momentos pasados y actuales.",
-            "p2":"La fragilidad del material al igual que lo endeble de la memoria se unen en ejercicios de forma, textura y color que nos invitan a observar de cerca y detenidamente cada quiebre y cada transición de tiempo imaginado. "
+        "abrigo": {
+            "titulo": "Capas de abrigo",
+            "sub": "Fragmentos de pinturas descascaradas sobre papel extraídas de una vivienda del Delta del Paraná",
+            "p1": "Capas de Abrigo intenta estimular en los espectadores la memoria individual y a la vez colectiva. Busca generar un espacio íntimo y reflexivo en torno a lo cotidiano. Re instalando estas piezas en espacios ajenos a su existencia, los  fragmentos de pintura de una casa abandonada funcionan como símbolo del todo. Pensando en la vivienda como resguardo y cobijo, la artista busca en ellas sus pieles y capas de abrigo. Cada superposición de color y textura registra el tiempo vivido. Esta serie esconde el abandono como característica no solo visual sino real. Intenta reconstruir las historias que habitaron esas construcciones, trayendo a la luz nuevamente los relatos que constituyeron a las familias que habitaron esos espacios,  proponiendo a partir del lenguaje de la pintura, re ensamblar momentos pasados y actuales.",
+            "p2": "La fragilidad del material al igual que lo endeble de la memoria se unen en ejercicios de forma, textura y color que nos invitan a observar de cerca y detenidamente cada quiebre y cada transición de tiempo imaginado. "
         },
-        "piel":{
-            "titulo":"Piel de río",
-            "sub":"Cuerpo, monte y paño de bolsas de infusiones. Fotografía digital papel edition 100% algodón",
-            "p1":"-Colaboración fotográfica Jimeno Aelen-",
-            "p2":"Piel de Río es parte de una investigación autobiográfica que se sitúa en una porción de la Tercera Sección de Islas del Delta de San Fernando. Una región de gran biodiversidad, importancia histórica, política y económica para las provincias del litoral y Bs. As. A lo largo del tiempo, por decisiones político económicas desfavorables para la región, las familias debieron desplazarse para concentrarse en ciudades cercanas. A la artista le atrae esa idea de abandono y busca visibilizar desde las artes visuales el territorio y su memoria.Cada pieza está construida a partir de infusiones utilizadas y entregadas por distintas personas, por lo tanto están cargadas de encuentros y restos de tiempo. Esto resulta interesante ya que Rocío entiende a la tierra/cuerpo como un escenario poético y político, un entramado afectivo donde convergen experiencias e historias. Su cuerpo se envuelve con esas historias y transmuta."
+        "piel": {
+            "titulo": "Piel de río",
+            "sub": "Cuerpo, monte y paño de bolsas de infusiones. Fotografía digital papel edition 100% algodón",
+            "p1": "-Colaboración fotográfica Jimeno Aelen-",
+            "p2": "Piel de Río es parte de una investigación autobiográfica que se sitúa en una porción de la Tercera Sección de Islas del Delta de San Fernando. Una región de gran biodiversidad, importancia histórica, política y económica para las provincias del litoral y Bs. As. A lo largo del tiempo, por decisiones político económicas desfavorables para la región, las familias debieron desplazarse para concentrarse en ciudades cercanas. A la artista le atrae esa idea de abandono y busca visibilizar desde las artes visuales el territorio y su memoria.Cada pieza está construida a partir de infusiones utilizadas y entregadas por distintas personas, por lo tanto están cargadas de encuentros y restos de tiempo. Esto resulta interesante ya que Rocío entiende a la tierra/cuerpo como un escenario poético y político, un entramado afectivo donde convergen experiencias e historias. Su cuerpo se envuelve con esas historias y transmuta."
         },
-        "sintesis":{
-            "titulo":"Síntesis de la memoria",
-            "sub":"Bolsas de infusiones sobre MDF",
-            "p1":"Síntesis de la memoria es una obra que hace hincapié en el espacio, el color y lo sensorial. Representa la fachada de la casa donde vivieron la bisabuela, abuela y madre de la artista. Está ubicada en la tercera sección de islas del delta del Paraná, en la provincia de Buenos Aires. El color y la textura son un elemento activo en la obra, utilizándolo como lenguaje y código. Mediante variaciones de tonalidades sobre el soporte y gracias a la transparencia del material, se consigue un efecto óptico centrando la luz en el dibujo arquitectónico, mientras que el color imitativo del río domina la obra. Durante el proceso de trabajo las bolsas de infusiones transmutan para formar parte de un patrón geométrico siendo ubicadas cuidadosamente en yuxtaposición procurando sostener la forma, sus colores y transparencias. La geometría pensada desde la afectividad funciona como instrumento para ejercitar los recuerdos y construir estéticamente la memoria."
+        "sintesis": {
+            "titulo": "Síntesis de la memoria",
+            "sub": "Bolsas de infusiones sobre MDF",
+            "p1": "Síntesis de la memoria es una obra que hace hincapié en el espacio, el color y lo sensorial. Representa la fachada de la casa donde vivieron la bisabuela, abuela y madre de la artista. Está ubicada en la tercera sección de islas del delta del Paraná, en la provincia de Buenos Aires. El color y la textura son un elemento activo en la obra, utilizándolo como lenguaje y código. Mediante variaciones de tonalidades sobre el soporte y gracias a la transparencia del material, se consigue un efecto óptico centrando la luz en el dibujo arquitectónico, mientras que el color imitativo del río domina la obra. Durante el proceso de trabajo las bolsas de infusiones transmutan para formar parte de un patrón geométrico siendo ubicadas cuidadosamente en yuxtaposición procurando sostener la forma, sus colores y transparencias. La geometría pensada desde la afectividad funciona como instrumento para ejercitar los recuerdos y construir estéticamente la memoria."
         },
-        "memoria":{
-            "titulo":"Memoria cartográfica",
-            "sub":"Bordado sobre bolsas de infusiones coloreadas con materiales secos",
-            "p1":"Memoria cartográfica representa una porción de la tercera sección del delta de San Fernando, Buenos Aires. Tierra silenciosa, cargada de señales de un pasado activo y prolífico. El punto remarca la vivienda de la bisabuela, abuela y madre de la artista. Productoras de mimbre, madera y frutales. Para representar ese territorio se utilizaron restos de infusiones creando un diálogo poético entre el material y la región. Frágil, húmedo y a la vez resistente."
+        "memoria": {
+            "titulo": "Memoria cartográfica",
+            "sub": "Bordado sobre bolsas de infusiones coloreadas con materiales secos",
+            "p1": "Memoria cartográfica representa una porción de la tercera sección del delta de San Fernando, Buenos Aires. Tierra silenciosa, cargada de señales de un pasado activo y prolífico. El punto remarca la vivienda de la bisabuela, abuela y madre de la artista. Productoras de mimbre, madera y frutales. Para representar ese territorio se utilizaron restos de infusiones creando un diálogo poético entre el material y la región. Frágil, húmedo y a la vez resistente."
         },
-        "inestable":{
-            "titulo":"Inestable",
-            "sub":"Bordado sobre bolsas de infusiones con tres cúmulos de sus restos",
-            "p1":"Inestable es la identidad hecha territorio, objeto y espacio. Es una pieza bordada sobre un material frágil y a la vez resistente que evoca recorridos propios y colectivos en el tiempo.",
-            "p2":"A sus pies aparece el resto, el detrito de lo pasado.",
-            "p3":"Es parte de una investigación que se desarrolla en el territorio y las comunidades de la tercera sección del delta de San Fernando. Una región de gran biodiversidad, importancia histórica, política y económica para las provincias del litoral y Buenos Aires"
+        "inestable": {
+            "titulo": "Inestable",
+            "sub": "Bordado sobre bolsas de infusiones con tres cúmulos de sus restos",
+            "p1": "Inestable es la identidad hecha territorio, objeto y espacio. Es una pieza bordada sobre un material frágil y a la vez resistente que evoca recorridos propios y colectivos en el tiempo.",
+            "p2": "A sus pies aparece el resto, el detrito de lo pasado.",
+            "p3": "Es parte de una investigación que se desarrolla en el territorio y las comunidades de la tercera sección del delta de San Fernando. Una región de gran biodiversidad, importancia histórica, política y económica para las provincias del litoral y Buenos Aires"
         },
-        "devastacion":{
-            "titulo":"Devastación",
-            "sub":"Bolsas de infusiones quemadas sobre papel",
-            "p1":"Cuerpos orgánicos segmentados arden vulnerables, atrapados por la acción abrasiva del fuego. La obra pone el foco en la expansión de las urbes sobre los ríos, el auge del monocultivo. y el saqueo del ecosistema bajo las promesas de progreso. Los Humedales de la región del delta del Río Paraná son amenazados por el accionar de las economías actuales produciendo cambios devastadores para el ecosistema y sus habitantes. Lo cotidiano, lo ritual y las técnicas se transforman de manera forzada junto con el ecosistema, provocando la pérdida del ser/hacer. Mantener vivo estos quehaceres, y escenas cotidianas del espacio, es un acto político que defiende, no sólo el ecosistema con su biodiversidad, sino también a las comunidades y su identidad en relación al territorio."
+        "devastacion": {
+            "titulo": "Devastación",
+            "sub": "Bolsas de infusiones quemadas sobre papel",
+            "p1": "Cuerpos orgánicos segmentados arden vulnerables, atrapados por la acción abrasiva del fuego. La obra pone el foco en la expansión de las urbes sobre los ríos, el auge del monocultivo. y el saqueo del ecosistema bajo las promesas de progreso. Los Humedales de la región del delta del Río Paraná son amenazados por el accionar de las economías actuales produciendo cambios devastadores para el ecosistema y sus habitantes. Lo cotidiano, lo ritual y las técnicas se transforman de manera forzada junto con el ecosistema, provocando la pérdida del ser/hacer. Mantener vivo estos quehaceres, y escenas cotidianas del espacio, es un acto político que defiende, no sólo el ecosistema con su biodiversidad, sino también a las comunidades y su identidad en relación al territorio."
         },
-        "devenir":{
-            "titulo":"Devenir territorio",
-            "sub":"Bordado sobre bolsas de infusiones",
-            "p1":"Rocío Ricagno interpreta al monte como un lienzo y al río como conductor de recuerdos. Ambos guardan una multiplicidad de historias donde convergen sonidos, aromas, palabras, lo cotidiano y lo ritual. El cuerpo no está exento de la memoria, por el contrario, cada espacio recorrido se graba en nosotros sin darnos cuenta, y ahí se queda. El cuerpo es una matriz de vivencias, un collage de espacios y sentidos. En esa mezcla de experiencias, transformaciones y vínculos es cuando el ser deviene en territorio."
+        "devenir": {
+            "titulo": "Devenir territorio",
+            "sub": "Bordado sobre bolsas de infusiones",
+            "p1": "Rocío Ricagno interpreta al monte como un lienzo y al río como conductor de recuerdos. Ambos guardan una multiplicidad de historias donde convergen sonidos, aromas, palabras, lo cotidiano y lo ritual. El cuerpo no está exento de la memoria, por el contrario, cada espacio recorrido se graba en nosotros sin darnos cuenta, y ahí se queda. El cuerpo es una matriz de vivencias, un collage de espacios y sentidos. En esa mezcla de experiencias, transformaciones y vínculos es cuando el ser deviene en territorio."
         },
-        "seniorita":{
-            "titulo":"Señorita",
-            "sub":"Contrato de maestras de 1923 bordado a mano sobre guardapolvo blanco con escarapela",
-            "p1":"La obra denuncia el uso y apropiación del cuerpo de la mujer maestra en un tiempo histórico determinado pero que aún hoy pesa en las espaldas de las trabajadoras de la educación. La naturalización del término señorita y las consecuencias de ese estereotipo. El texto del bordado es una aproximación a partir de información que ronda en el imaginario cultural de la sociedad y el ámbito educativo.",
-            "p2":"Durante el proceso de construcción nacional se comenzó a poner a las mujeres delante del pizarrón. Se indicó que eran más idóneas para ocupar ese rol ya que la maternidad y el cuidado de los niños era en ellas algo innato, por amor, por vocación, de aquí el sueldo bajo y la poca valoración de su trabajo. Se esperaba que extendieran los cuidados y la enseñanza de valores de manera formal. Todavía resuena el dicho 'como una segunda madre'."
+        "seniorita": {
+            "titulo": "Señorita",
+            "sub": "Contrato de maestras de 1923 bordado a mano sobre guardapolvo blanco con escarapela",
+            "p1": "La obra denuncia el uso y apropiación del cuerpo de la mujer maestra en un tiempo histórico determinado pero que aún hoy pesa en las espaldas de las trabajadoras de la educación. La naturalización del término señorita y las consecuencias de ese estereotipo. El texto del bordado es una aproximación a partir de información que ronda en el imaginario cultural de la sociedad y el ámbito educativo.",
+            "p2": "Durante el proceso de construcción nacional se comenzó a poner a las mujeres delante del pizarrón. Se indicó que eran más idóneas para ocupar ese rol ya que la maternidad y el cuidado de los niños era en ellas algo innato, por amor, por vocación, de aquí el sueldo bajo y la poca valoración de su trabajo. Se esperaba que extendieran los cuidados y la enseñanza de valores de manera formal. Todavía resuena el dicho 'como una segunda madre'."
         },
-        "monte":{
+        "monte": {
             "titulo": "¿Que guarda el monte?",
-            "p1": "¿Qué guarda el monte? Es una pieza textil construida a partir de la sublimación de una cartografía naval ubicada en uno de los pasillos de una casa familiar en el Delta del Paraná. Telas plegadas y cortadas unidas mediante puntadas manuales atraviesan poéticamente el territorio. Texturas y colores evocan la suavidad del agua y la rugosidad de la tierra. A través de este libro, se invita al lector a sumergirse en un viaje imaginario y sensorial por los paisajes cambiantes del delta, donde las islas se transforman con el ritmo de las mareas y la vida se desarrolla en una íntima conexión con el entorno." 
+            "sub": "Sublimado y bordado sobre tela",
+            "p1": "¿Qué guarda el monte? Es una pieza textil construida a partir de la sublimación de una cartografía naval ubicada en uno de los pasillos de una casa familiar en el Delta del Paraná. Telas plegadas y cortadas unidas mediante puntadas manuales atraviesan poéticamente el territorio. Texturas y colores evocan la suavidad del agua y la rugosidad de la tierra. A través de este libro, se invita al lector a sumergirse en un viaje imaginario y sensorial por los paisajes cambiantes del delta, donde las islas se transforman con el ritmo de las mareas y la vida se desarrolla en una íntima conexión con el entorno."
         },
-        "construir":{
+        "construir": {
             "titulo": "Construir y sostener",
             "p1": "Acción performática realizada a orillas del arroyo El Pescado en las afueras de la ciudad de La Plata en el marco de las prácticas artísticas en Residencia Interzona."
+        },
+        "fondo": {
+            "titulo": "Fondo de río",
+            "sub": "Bolsas de infusiones sobre madera y acrílico",
+            "p1": "Sin texto"
+        },
+        "casa": {
+            "titulo": "La casa de atrás",
+            "sub": "Bolsas de infusiones sobre madera y acrílico",
+            "p1": "sin texto"
         }
     },
     "lang_es": "Español",

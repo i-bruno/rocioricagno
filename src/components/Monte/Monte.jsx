@@ -16,7 +16,7 @@ const Monte = () => {
                     {t("arte.monte.titulo")}
                 </h6>
                 <p className='textoDetalle'>
-                    Sublimado y bordado sobre tela
+                    {t("arte.monte.sub")}
                 </p>
                 <p className='textoDetalle'>
                     2024

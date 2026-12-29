@@ -21,7 +21,7 @@ const Sintesis = () => {
                     {t("arte.sintesis.sub")}
                 </p>
                 <p className='textoDetalle'>
-                    2023
+                    2022
                 </p>
                 <p className='textoDetalle'>
                     100 x 130 cm

@@ -117,6 +117,16 @@ export const Navbar = () => {
                                                 {t("arte.construir.titulo")}
                                             </NavLink>
                                         </li>
+                                        <li onClick={closeMenu}>
+                                            <NavLink to={`/casa`} className="dropdown-item w-auto">
+                                                {t("arte.casa.titulo")}
+                                            </NavLink>
+                                        </li>
+                                        <li onClick={closeMenu}>
+                                            <NavLink to={`/fondo`} className="dropdown-item w-auto">
+                                                {t("arte.fondo.titulo")}
+                                            </NavLink>
+                                        </li>
                                     </ul>
                                 </li>
                                 <li className="nav-item" onClick={closeMenu}>

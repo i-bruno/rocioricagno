@@ -1,0 +1,27 @@
+.contenedorTexto {
+    padding: 1rem;
+    text-align: justify;
+    font-size: small;
+    display:flex;
+    justify-content: flex-end;
+    flex-direction: column;
+}
+
+.firma{
+    width: 100%;
+    align-items: flex-end;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+}
+
+.firma p {
+    margin:1px;
+}
+
+@media (min-width: 900px) {
+    .contenedorTexto{
+        margin-left: 10rem;
+        margin-right: 10rem;
+    }
+}

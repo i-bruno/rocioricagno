@@ -79,6 +79,14 @@ const Obras = (props) => {
     "./img/obras/11_construir/construir08.webp"
   ]
 
+  let fondo = [
+    "./img/obras/13_fondo/01_fondo.webp"
+  ]
+
+    let casa = [
+    "./img/obras/14_casa/01_casa.webp"
+  ]
+
   switch (props.obra) {
 
     case 'proyectoarana':
@@ -274,6 +282,40 @@ const Obras = (props) => {
           <PhotoProvider>
             <div className="contenedor">
               {monte.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
+
+          case 'fondo':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {fondo.map((image, index) => {
+                return (
+                  <PhotoView key={index} src={image}>
+                    <img src={image} alt="obras de arte" className='imgObras' />
+                  </PhotoView>
+                )
+              })}
+            </div>
+          </PhotoProvider>
+        </>
+      )
+
+          case 'casa':
+      return (
+        <>
+          <PhotoProvider>
+            <div className="contenedor">
+              {casa.map((image, index) => {
                 return (
                   <PhotoView key={index} src={image}>
                     <img src={image} alt="obras de arte" className='imgObras' />
